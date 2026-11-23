@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ariad 개인정보 처리방침</title>
+<!-- Draft (2026-11-23). Same text as docs/store/privacy-policy.md; keep both in step. Served at https://seoune-prog.github.io/ariad/privacy/ (same pattern as ShotBrief). Effective 2026-11-24. -->
+<style>
+  :root { --bg: #ffffff; --text: #1d1d1f; --muted: #6e6e73; --card: #f5f5f7; --accent: #0071e3; --line: #d2d2d7; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #000000; --text: #f5f5f7; --muted: #a1a1a6; --card: #1c1c1e; --accent: #2997ff; --line: #38383a; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif; word-break: keep-all; }
+  main { max-width: 680px; margin: 0 auto; padding: 56px 20px 96px; }
+  h1 { font-size: 32px; line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.02em; }
+  .meta { color: var(--muted); font-size: 14px; margin: 0 0 28px; }
+  .summary { background: var(--card); border-radius: 16px; padding: 18px 20px; font-weight: 600; margin: 0 0 32px; }
+  h2 { font-size: 18px; margin: 32px 0 8px; }
+  ul { margin: 0; padding-left: 20px; }
+  li + li { margin-top: 6px; }
+  p { margin: 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; padding: 8px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 500; }
+  td:first-child { padding-right: 16px; white-space: nowrap; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 56px 0 0; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Ariad 개인정보 처리방침</h1>
+  <p class="meta">시행일 2026년 11월 24일 · <a href="#en">English</a> · <a href="../">Ariad Host 내려받기</a></p>
+  <p class="summary">Ariad는 사용자 정보를 수집하지 않습니다. 화면, 입력, 소리, 파일은 사용자의 기기와 사용자의 Mac 사이에서만 오갑니다.</p>
+
+  <h2>1. 수집하는 정보</h2>
+  <p>없습니다. 계정, 이름, 이메일, 사용 통계, 오류 보고, 광고 식별자를 수집하지 않으며, 운영자가 운영하는 서버도 없습니다.</p>
+
+  <h2>2. 기기 안에만 저장하는 것</h2>
+  <ul>
+    <li>등록한 Mac의 이름과 주소, 마지막 연결 시각</li>
+    <li>연결에 쓰는 기기별 암호 키(이 기기의 키체인, 백업·동기화 제외)</li>
+    <li>화면·소리·화질 같은 설정, 최근 연결 기록(최근 50회, 기기 밖으로 보내지 않음)</li>
+  </ul>
+
+  <h2>3. 사용자의 iCloud (켠 경우에만)</h2>
+  <p>같은 Apple 계정의 기기끼리 Mac을 찾고 새 기기를 승인하도록, 사용자의 비공개 iCloud 데이터베이스에 Mac의 주소와 암호화된 등록 정보를 둡니다. 이 데이터는 Apple이 보관하며 운영자는 볼 수 없습니다.</p>
+
+  <h2>4. 연결과 외부 서비스</h2>
+  <ul>
+    <li>화면, 입력, 소리, 클립보드, 파일은 이 기기와 사용자의 Mac(Ariad Host) 사이에서 암호화(TLS·DTLS)되어 직접 오갑니다. 중계 서버를 거치지 않습니다.</li>
+    <li>밖에서 연결할 때 공인 IP 주소를 알기 위해 공개 STUN 서버(Google, Cloudflare)에 짧은 요청을 보냅니다. 개인 정보는 들어가지 않으며, 서버는 요청한 IP 주소를 볼 수 있습니다.</li>
+    <li>암호 관리자가 '숨김'으로 표시한 클립보드 내용은 보내지 않습니다.</li>
+    <li>Mac용 Ariad Host는 새 버전을 확인하려고 켜질 때와 하루 한 번 내려받기 주소의 버전 정보 파일을 읽습니다. 개인 정보는 들어가지 않으며, 파일을 둔 저장소는 요청한 IP 주소를 볼 수 있습니다. 접속 앱(iPhone·iPad·Mac의 Ariad)은 이 요청을 하지 않습니다.</li>
+  </ul>
+
+  <h2>5. 권한</h2>
+  <table>
+    <tr><th>권한</th><th>쓰는 곳</th></tr>
+    <tr><td>로컬 네트워크</td><td>같은 네트워크의 Mac 찾기와 연결</td></tr>
+    <tr><td>Face ID (선택)</td><td>앱을 열 때 확인. 기본 꺼짐, 결과만 기기 안에서 사용</td></tr>
+    <tr><td>파일 앱·Finder 폴더 (선택)</td><td>연결 중에 Mac의 데스크탑·문서·다운로드를 보여 줌</td></tr>
+  </table>
+
+  <h2>6. 문의</h2>
+  <p>Youngjun Seo · <a href="mailto:loopai.appsupport@gmail.com">loopai.appsupport@gmail.com</a></p>
+
+  <hr id="en">
+  <h1 style="margin-top:40px" lang="en">Ariad Privacy Policy</h1>
+  <div lang="en">
+  <p class="summary" style="margin-top:20px">Ariad collects no personal data. Your screen, input, sound and files travel only between your device and your own Mac.</p>
+  <h2>1. What we collect</h2>
+  <p>Nothing: no account, analytics, crash reports or ad identifiers, and no servers of ours.</p>
+  <h2>2. Stored on your device only</h2>
+  <p>Registered Macs (name, address, last connected), a per-device key in this device's Keychain (not backed up or synced), settings, and a local connection log (last 50 sessions, never sent anywhere).</p>
+  <h2>3. Your iCloud (only if turned on)</h2>
+  <p>Your Mac's address and encrypted registration data in your private iCloud database, so devices on the same Apple Account can find and approve each other. Apple stores it; we cannot see it.</p>
+  <h2>4. Connections</h2>
+  <p>Encrypted (TLS/DTLS) directly between your device and your Mac (Ariad Host), with no relay. To find your public IP when away from home the app sends a short request to public STUN servers (Google, Cloudflare), which see the requesting IP address. Clipboard items marked concealed by password managers are never sent. Ariad Host reads a version file from our download location at launch and once a day to check for updates; it carries no personal data, and the file host sees the requesting IP address. The Ariad apps themselves do not make this request.</p>
+  <h2>5. Permissions</h2>
+  <p>Local Network (find and connect to your Mac), Face ID (optional, off by default), Mac folders in Files and Finder (optional).</p>
+  <h2>6. Contact</h2>
+  <p>Youngjun Seo · <a href="mailto:loopai.appsupport@gmail.com">loopai.appsupport@gmail.com</a></p>
+  </div>
+</main>
+</body>
+</html>
