@@ -1,12 +1,12 @@
 {
   "version": "0.2.0",
-  "build": "485",
+  "build": "494",
   "minimumOS": "14.0",
-  "url": "AriadHost-0.2.0-485.zip",
-  "sha256": "b2b5003cc3e16ae88374d3196ca0390c77a9506e48201be064e2e09dc032213f",
-  "size": 21945368,
+  "url": "AriadHost-0.2.0-494.zip",
+  "sha256": "413353b2dd7ae6c02fae24b39f073b2546b54f5e9f7859b570ee6523a4746753",
+  "size": 22666403,
   "notes": {
-    "ko": "화면 공유 알림 오표시를 고치고, 점검과 권한 안내를 다듬었습니다.",
-    "en": "Fixes a false Screen Sharing notice; clearer checks and permission guide."
+    "ko": "숫자 비교로 등록, 초대 링크, 준비 완료 화면을 더했습니다.",
+    "en": "Register by comparing digits, invite links, and a setup-complete page."
   }
 }
