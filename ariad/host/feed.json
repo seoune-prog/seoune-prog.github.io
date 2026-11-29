@@ -1,12 +1,12 @@
 {
   "version": "0.2.0",
-  "build": "473",
+  "build": "482",
   "minimumOS": "14.0",
-  "url": "AriadHost-0.2.0-473.zip",
-  "sha256": "97430ee46a3c6f7378710fae7259b915a0183a14be716bbc2f03fc5a003edcbf",
-  "size": 21896995,
+  "url": "AriadHost-0.2.0-482.zip",
+  "sha256": "0602dc254a6d72fdbe475d2f49c1d2517aeccb04126f549cb161b2a27a644fea",
+  "size": 21914001,
   "notes": {
-    "ko": "첫 공개 버전입니다.",
-    "en": "First public version."
+    "ko": "메뉴 막대 아이콘을 바꾸고 숫자 받기 화면을 다듬었습니다.",
+    "en": "New menu bar icon and a cleaner pairing code screen."
   }
 }
