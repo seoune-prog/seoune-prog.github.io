@@ -1,12 +1,12 @@
 {
   "version": "0.2.0",
-  "build": "577",
+  "build": "585",
   "minimumOS": "14.0",
-  "url": "AriadHost-0.2.0-577.zip",
-  "sha256": "2df03e53b682706e5c02115f67406e7d1307322052ca0e806575ec4a3f7fd858",
-  "size": 23127630,
+  "url": "AriadHost-0.2.0-585.zip",
+  "sha256": "404a913bb780d6058a939bafd12b64ce08f94c3e1133702533d684ccf908aa98",
+  "size": 23160745,
   "notes": {
-    "ko": "iPhone 연결 안정성, 새 아이콘",
-    "en": "Steadier iPhone connections, new icon"
+    "ko": "Mac 연결 기능 복구, 5G 연결 개선",
+    "en": "Mac features restored, better 5G connections"
   }
 }
