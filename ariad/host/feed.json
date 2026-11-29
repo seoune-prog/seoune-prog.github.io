@@ -1,12 +1,12 @@
 {
   "version": "0.2.0",
-  "build": "561",
+  "build": "562",
   "minimumOS": "14.0",
-  "url": "AriadHost-0.2.0-561.zip",
-  "sha256": "8bd861ea3a96708a0377aaf9c937ca9dc692094dc569337202ed605862687465",
-  "size": 22846558,
+  "url": "AriadHost-0.2.0-562.zip",
+  "sha256": "6bf1447a72dda347355c1ab7f44157318c237c7b057babb5bb1445c911acc923",
+  "size": 22851359,
   "notes": {
-    "ko": "큰 이미지도 클립보드로 붙여 넣을 수 있습니다.",
-    "en": "Large images now paste through the clipboard."
+    "ko": "큰 이미지도 원본 크기로 붙여 넣을 수 있습니다.",
+    "en": "Large images paste at full size."
   }
 }
