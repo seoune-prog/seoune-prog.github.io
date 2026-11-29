@@ -1,12 +1,12 @@
 {
   "version": "0.2.0",
-  "build": "562",
+  "build": "567",
   "minimumOS": "14.0",
-  "url": "AriadHost-0.2.0-562.zip",
-  "sha256": "6bf1447a72dda347355c1ab7f44157318c237c7b057babb5bb1445c911acc923",
-  "size": 22851359,
+  "url": "AriadHost-0.2.0-567.zip",
+  "sha256": "224184943f8796d39c806606d7f9eabb7144859d17e3ce78090f6011512117db",
+  "size": 22849027,
   "notes": {
-    "ko": "큰 이미지도 원본 크기로 붙여 넣을 수 있습니다.",
-    "en": "Large images paste at full size."
+    "ko": "밖에서 연결이 더 안정적입니다.",
+    "en": "More reliable connections from outside."
   }
 }
