@@ -1,12 +1,12 @@
 {
   "version": "0.2.0",
-  "build": "555",
+  "build": "561",
   "minimumOS": "14.0",
-  "url": "AriadHost-0.2.0-555.zip",
-  "sha256": "e31c621fc500a938d4199c7d00118f9dbd00a9d4d2301e9b71b54f0d0506aaf0",
-  "size": 22834603,
+  "url": "AriadHost-0.2.0-561.zip",
+  "sha256": "8bd861ea3a96708a0377aaf9c937ca9dc692094dc569337202ed605862687465",
+  "size": 22846558,
   "notes": {
-    "ko": "설정 화면을 다듬었습니다.",
-    "en": "Polished settings."
+    "ko": "큰 이미지도 클립보드로 붙여 넣을 수 있습니다.",
+    "en": "Large images now paste through the clipboard."
   }
 }
