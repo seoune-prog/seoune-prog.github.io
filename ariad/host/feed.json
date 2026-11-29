@@ -1,12 +1,12 @@
 {
   "version": "0.2.0",
-  "build": "585",
+  "build": "588",
   "minimumOS": "14.0",
-  "url": "AriadHost-0.2.0-585.zip",
-  "sha256": "404a913bb780d6058a939bafd12b64ce08f94c3e1133702533d684ccf908aa98",
-  "size": 23160745,
+  "url": "AriadHost-0.2.0-588.zip",
+  "sha256": "cac6422ccbe6c836400cdfb468620705daafeca8b30c12b31698ac029cf792d3",
+  "size": 23164877,
   "notes": {
-    "ko": "Mac 연결 기능 복구, 5G 연결 개선",
-    "en": "Mac features restored, better 5G connections"
+    "ko": "숨겨진 기기 대신 새 기기가 주 화면을 넘겨받음",
+    "en": "A new device takes over from one that isn't watching"
   }
 }
