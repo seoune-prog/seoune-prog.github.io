@@ -1,12 +1,12 @@
 {
   "version": "0.2.0",
-  "build": "499",
+  "build": "503",
   "minimumOS": "14.0",
-  "url": "AriadHost-0.2.0-499.zip",
-  "sha256": "58c0f35d19d50e89ba34419f352aec6b336703478f872601edcee75670ee1345",
-  "size": 22666329,
+  "url": "AriadHost-0.2.0-503.zip",
+  "sha256": "b9997223f78abcd37ea832b97acfb1c542bdbf735bec1bb20da41a539989de38",
+  "size": 22664241,
   "notes": {
-    "ko": "화면 정리와 안정성 개선.",
-    "en": "Polish and stability fixes."
+    "ko": "끌어다 놓기 안내와 등록 화면을 다듬었습니다.",
+    "en": "Fixed dragging from the permission guide; cleaner registration."
   }
 }
