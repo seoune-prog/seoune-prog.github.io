@@ -1,12 +1,12 @@
 {
   "version": "0.2.0",
-  "build": "513",
+  "build": "519",
   "minimumOS": "14.0",
-  "url": "AriadHost-0.2.0-513.zip",
-  "sha256": "a1f750fe9aa854884b25e7464349005ec56ded14e1e145fab053af1eac59a28d",
-  "size": 22790850,
+  "url": "AriadHost-0.2.0-519.zip",
+  "sha256": "106e2a64c8478d43c0bded348ed7c5c5ecf6217aac425264aca90d0699880d14",
+  "size": 22802583,
   "notes": {
-    "ko": "처음 쓰는 흐름과 연결 속도를 다듬었습니다.",
-    "en": "Smoother first run and faster local connections."
+    "ko": "근처 Mac에 이름과 기종이 보이고, 등록 화면을 다듬었습니다.",
+    "en": "Nearby Macs show their name and kind; cleaner registration."
   }
 }
