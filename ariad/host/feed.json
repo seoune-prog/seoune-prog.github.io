@@ -1,12 +1,12 @@
 {
   "version": "0.2.0",
-  "build": "505",
+  "build": "513",
   "minimumOS": "14.0",
-  "url": "AriadHost-0.2.0-505.zip",
-  "sha256": "413c04045bc393a69ca9e7ae0d7c7f8732c0f5b9018c38569f554a5685043beb",
-  "size": 22762659,
+  "url": "AriadHost-0.2.0-513.zip",
+  "sha256": "a1f750fe9aa854884b25e7464349005ec56ded14e1e145fab053af1eac59a28d",
+  "size": 22790850,
   "notes": {
-    "ko": "집 밖에서도 초대 링크로 등록할 수 있습니다.",
-    "en": "Invite links now work away from home."
+    "ko": "처음 쓰는 흐름과 연결 속도를 다듬었습니다.",
+    "en": "Smoother first run and faster local connections."
   }
 }
