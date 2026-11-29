@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "build": "473",
+  "minimumOS": "14.0",
+  "url": "AriadHost-0.2.0-473.zip",
+  "sha256": "97430ee46a3c6f7378710fae7259b915a0183a14be716bbc2f03fc5a003edcbf",
+  "size": 21896995,
+  "notes": {
+    "ko": "첫 공개 버전입니다.",
+    "en": "First public version."
+  }
+}
