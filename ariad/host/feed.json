@@ -1,12 +1,12 @@
 {
   "version": "0.2.0",
-  "build": "482",
+  "build": "485",
   "minimumOS": "14.0",
-  "url": "AriadHost-0.2.0-482.zip",
-  "sha256": "0602dc254a6d72fdbe475d2f49c1d2517aeccb04126f549cb161b2a27a644fea",
-  "size": 21914001,
+  "url": "AriadHost-0.2.0-485.zip",
+  "sha256": "b2b5003cc3e16ae88374d3196ca0390c77a9506e48201be064e2e09dc032213f",
+  "size": 21945368,
   "notes": {
-    "ko": "메뉴 막대 아이콘을 바꾸고 숫자 받기 화면을 다듬었습니다.",
-    "en": "New menu bar icon and a cleaner pairing code screen."
+    "ko": "화면 공유 알림 오표시를 고치고, 점검과 권한 안내를 다듬었습니다.",
+    "en": "Fixes a false Screen Sharing notice; clearer checks and permission guide."
   }
 }
