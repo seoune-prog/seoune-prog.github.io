@@ -1,12 +1,12 @@
 {
   "version": "0.2.0",
-  "build": "519",
+  "build": "551",
   "minimumOS": "14.0",
-  "url": "AriadHost-0.2.0-519.zip",
-  "sha256": "106e2a64c8478d43c0bded348ed7c5c5ecf6217aac425264aca90d0699880d14",
-  "size": 22802583,
+  "url": "AriadHost-0.2.0-551.zip",
+  "sha256": "da21fa1c172331ceded9d90e19e85ad87462b9f4ade3114e50c33a613029f9ed",
+  "size": 22831299,
   "notes": {
-    "ko": "근처 Mac에 이름과 기종이 보이고, 등록 화면을 다듬었습니다.",
-    "en": "Nearby Macs show their name and kind; cleaner registration."
+    "ko": "첫 실행 안내와 설정 화면을 다듬었습니다.",
+    "en": "Polished first run and settings."
   }
 }
