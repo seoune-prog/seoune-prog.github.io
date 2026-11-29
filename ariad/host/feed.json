@@ -1,12 +1,12 @@
 {
   "version": "0.2.0",
-  "build": "576",
+  "build": "577",
   "minimumOS": "14.0",
-  "url": "AriadHost-0.2.0-576.zip",
-  "sha256": "c697a3a3de4a426a9c2b9104ff44809a11dd20e712cf71178d096cedbe9ba15c",
-  "size": 23102652,
+  "url": "AriadHost-0.2.0-577.zip",
+  "sha256": "2df03e53b682706e5c02115f67406e7d1307322052ca0e806575ec4a3f7fd858",
+  "size": 23127630,
   "notes": {
-    "ko": "새 아이콘, 연결 안정성 개선",
-    "en": "New icon and steadier connections"
+    "ko": "iPhone 연결 안정성, 새 아이콘",
+    "en": "Steadier iPhone connections, new icon"
   }
 }
