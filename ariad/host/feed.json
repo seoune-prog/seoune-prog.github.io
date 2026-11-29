@@ -1,12 +1,12 @@
 {
   "version": "0.2.0",
-  "build": "551",
+  "build": "555",
   "minimumOS": "14.0",
-  "url": "AriadHost-0.2.0-551.zip",
-  "sha256": "da21fa1c172331ceded9d90e19e85ad87462b9f4ade3114e50c33a613029f9ed",
-  "size": 22831299,
+  "url": "AriadHost-0.2.0-555.zip",
+  "sha256": "e31c621fc500a938d4199c7d00118f9dbd00a9d4d2301e9b71b54f0d0506aaf0",
+  "size": 22834603,
   "notes": {
-    "ko": "첫 실행 안내와 설정 화면을 다듬었습니다.",
-    "en": "Polished first run and settings."
+    "ko": "설정 화면을 다듬었습니다.",
+    "en": "Polished settings."
   }
 }
