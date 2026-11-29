@@ -1,12 +1,12 @@
 {
   "version": "0.2.0",
-  "build": "494",
+  "build": "499",
   "minimumOS": "14.0",
-  "url": "AriadHost-0.2.0-494.zip",
-  "sha256": "413353b2dd7ae6c02fae24b39f073b2546b54f5e9f7859b570ee6523a4746753",
-  "size": 22666403,
+  "url": "AriadHost-0.2.0-499.zip",
+  "sha256": "58c0f35d19d50e89ba34419f352aec6b336703478f872601edcee75670ee1345",
+  "size": 22666329,
   "notes": {
-    "ko": "숫자 비교로 등록, 초대 링크, 준비 완료 화면을 더했습니다.",
-    "en": "Register by comparing digits, invite links, and a setup-complete page."
+    "ko": "화면 정리와 안정성 개선.",
+    "en": "Polish and stability fixes."
   }
 }
