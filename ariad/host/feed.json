@@ -1,12 +1,12 @@
 {
   "version": "0.2.0",
-  "build": "567",
+  "build": "576",
   "minimumOS": "14.0",
-  "url": "AriadHost-0.2.0-567.zip",
-  "sha256": "224184943f8796d39c806606d7f9eabb7144859d17e3ce78090f6011512117db",
-  "size": 22849027,
+  "url": "AriadHost-0.2.0-576.zip",
+  "sha256": "c697a3a3de4a426a9c2b9104ff44809a11dd20e712cf71178d096cedbe9ba15c",
+  "size": 23102652,
   "notes": {
-    "ko": "밖에서 연결이 더 안정적입니다.",
-    "en": "More reliable connections from outside."
+    "ko": "새 아이콘, 연결 안정성 개선",
+    "en": "New icon and steadier connections"
   }
 }
