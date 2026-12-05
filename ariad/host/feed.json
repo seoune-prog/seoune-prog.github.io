@@ -1,12 +1,12 @@
 {
   "version": "0.2.0",
-  "build": "648",
+  "build": "750",
   "minimumOS": "14.0",
-  "url": "AriadHost-0.2.0-648.zip",
-  "sha256": "69f6701f0d2ba2b64074b3138c88480c0ba91efb896d5fa51853725726e29066",
-  "size": 28061317,
+  "url": "AriadHost-0.2.0-750.zip",
+  "sha256": "bd6e287c6d8865b3915dca114e8388f3f6a8ab84b42d06fcb83758bf7795ca91",
+  "size": 30180970,
   "notes": {
-    "ko": "Mac에서 접속할 때 화면 설정과 기능이 제대로 전달됩니다.",
-    "en": "Connections from a Mac get their screen settings and features again."
+    "ko": "App Store의 Ariad 1.0.1과 Mac용 Ariad에 맞춘 Host입니다.",
+    "en": "Matches Ariad 1.0.1 on the App Store and Ariad for Mac."
   }
 }
