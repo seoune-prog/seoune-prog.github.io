@@ -1,12 +1,12 @@
 {
   "version": "0.2.0",
-  "build": "588",
+  "build": "648",
   "minimumOS": "14.0",
-  "url": "AriadHost-0.2.0-588.zip",
-  "sha256": "cac6422ccbe6c836400cdfb468620705daafeca8b30c12b31698ac029cf792d3",
-  "size": 23164877,
+  "url": "AriadHost-0.2.0-648.zip",
+  "sha256": "69f6701f0d2ba2b64074b3138c88480c0ba91efb896d5fa51853725726e29066",
+  "size": 28061317,
   "notes": {
-    "ko": "숨겨진 기기 대신 새 기기가 주 화면을 넘겨받음",
-    "en": "A new device takes over from one that isn't watching"
+    "ko": "Mac에서 접속할 때 화면 설정과 기능이 제대로 전달됩니다.",
+    "en": "Connections from a Mac get their screen settings and features again."
   }
 }
