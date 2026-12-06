@@ -1,12 +1,12 @@
 {
   "version": "0.2.0",
-  "build": "750",
+  "build": "779",
   "minimumOS": "14.0",
-  "url": "AriadHost-0.2.0-750.zip",
-  "sha256": "bd6e287c6d8865b3915dca114e8388f3f6a8ab84b42d06fcb83758bf7795ca91",
-  "size": 30180970,
+  "url": "AriadHost-0.2.0-779.zip",
+  "sha256": "6bbb6ca2b9fd5655853ff0d8088a3636bbb8612781e21c9e5eaf9f0cda035c93",
+  "size": 30570807,
   "notes": {
-    "ko": "App Store의 Ariad 1.0.1과 Mac용 Ariad에 맞춘 Host입니다.",
-    "en": "Matches Ariad 1.0.1 on the App Store and Ariad for Mac."
+    "ko": "App Store의 Ariad 1.0.2에 맞춘 Host입니다. iPad 트랙패드 스크롤·포인터와 Magic Keyboard 입력이 더 매끄러워졌고, 네트워크가 잠시 흔들려도 화질이 덜 떨어집니다. Host가 켜지자마자 종료되던 문제를 고쳤습니다.",
+    "en": "Matches Ariad 1.0.2 on the App Store. Smoother iPad trackpad scrolling, pointer movement and Magic Keyboard typing; picture quality holds up better during brief network hiccups. Fixes Host quitting right after launch."
   }
 }
