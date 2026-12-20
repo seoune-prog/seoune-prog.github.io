@@ -1,12 +1,12 @@
 {
   "version": "0.2.0",
-  "build": "779",
+  "build": "869",
   "minimumOS": "14.0",
-  "url": "AriadHost-0.2.0-779.zip",
-  "sha256": "6bbb6ca2b9fd5655853ff0d8088a3636bbb8612781e21c9e5eaf9f0cda035c93",
-  "size": 30570807,
+  "url": "AriadHost-0.2.0-869.zip",
+  "sha256": "fb0dfb137683d5b1ffe6b286016113aef888e2c3d818dec846cae877ad175067",
+  "size": 33536758,
   "notes": {
-    "ko": "App Store의 Ariad 1.0.2에 맞춘 Host입니다. iPad 트랙패드 스크롤·포인터와 Magic Keyboard 입력이 더 매끄러워졌고, 네트워크가 잠시 흔들려도 화질이 덜 떨어집니다. Host가 켜지자마자 종료되던 문제를 고쳤습니다.",
-    "en": "Matches Ariad 1.0.2 on the App Store. Smoother iPad trackpad scrolling, pointer movement and Magic Keyboard typing; picture quality holds up better during brief network hiccups. Fixes Host quitting right after launch."
+    "ko": "iPhone에서 입력란을 누르면 키보드가 열리고, iPad에서는 Mac Dock 위치를 선택할 수 있습니다. 파일을 받을 폴더를 지정할 수 있고, 네트워크가 바뀔 때 화면 복구와 포인터 동작을 개선했습니다. 새 기능은 최신 Ariad 앱에서 사용할 수 있습니다.",
+    "en": "Improved screen recovery and pointer handling when switching networks. With the latest Ariad app, tapping a text field opens the iPhone keyboard, you can choose the Mac Dock position on iPad, and you can select where the Mac saves incoming files."
   }
 }
