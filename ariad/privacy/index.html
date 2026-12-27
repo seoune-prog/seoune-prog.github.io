@@ -38,6 +38,7 @@
   <h2>2. 기기 안에만 저장하는 것</h2>
   <ul>
     <li>등록한 Mac의 이름과 주소, 마지막 연결 시각</li>
+    <li>첫 화면에 보여 줄 Mac의 배경화면 그림과 최근 쓴 앱의 이름·아이콘</li>
     <li>연결에 쓰는 기기별 암호 키(이 기기의 키체인, 백업·동기화 제외)</li>
     <li>화면·소리·화질 같은 설정, 최근 연결 기록(최근 50회, 기기 밖으로 보내지 않음)</li>
   </ul>
@@ -61,7 +62,8 @@
     <tr><td>Face ID (선택)</td><td>앱을 열 때 확인. 기본 꺼짐, 결과만 기기 안에서 사용</td></tr>
     <tr><td>파일 앱·Finder 폴더 (선택)</td><td>연결 중에 Mac의 데스크탑·문서·다운로드를 보여 줌</td></tr>
     <tr><td>카메라 (선택)</td><td>캡처 카드 모드에서 HDMI 캡처 카드의 영상을 이 기기에 보여 줌. 내장 카메라는 쓰지 않음</td></tr>
-    <tr><td>마이크 (Mac, 선택)</td><td>캡처 카드 모드에서 캡처 카드의 소리를 이 Mac에서 재생. 기본 꺼짐</td></tr>
+    <tr><td>마이크 (선택)</td><td>켜 둔 동안 이 기기의 마이크 소리를 연결한 사용자의 Mac으로 보냄. 저장하지 않음. 캡처 카드의 소리는 이 기기에서만 재생. 기본 꺼짐</td></tr>
+    <tr><td>음성 인식 (iPhone·iPad, 선택)</td><td>음성을 켜면 말한 내용을 이 기기 안에서만 글자로 바꿔 보여 줌. 저장하지 않음</td></tr>
   </table>
 
   <h2>6. 문의</h2>
@@ -74,13 +76,13 @@
   <h2>1. What we collect</h2>
   <p>Nothing: no account, analytics, crash reports or ad identifiers, and no servers of ours.</p>
   <h2>2. Stored on your device only</h2>
-  <p>Registered Macs (name, address, last connected), a per-device key in this device's Keychain (not backed up or synced), settings, and a local connection log (last 50 sessions, never sent anywhere).</p>
+  <p>Registered Macs (name, address, last connected), the wallpaper and recent apps (names and icons) of your Mac for the first screen, a per-device key in this device's Keychain (not backed up or synced), settings, and a local connection log (last 50 sessions, never sent anywhere).</p>
   <h2>3. Your iCloud (only if turned on)</h2>
   <p>Your Mac's address and encrypted registration data in your private iCloud database, so devices on the same Apple Account can find and approve each other. Apple stores it; we cannot see it. So that devices on the same Apple Account can register without a code, the Mac's name and a registration key are also kept in your iCloud Keychain (end-to-end encrypted). Turning off “Connect My Apple Devices Without Asking” in Ariad Host removes them.</p>
   <h2>4. Connections</h2>
   <p>Encrypted (TLS/DTLS) directly between your device and your Mac (Ariad Host), with no relay. To find your public IP when away from home the app sends a short request to public STUN servers (Google, Cloudflare), which see the requesting IP address. Clipboard items marked concealed by password managers are never sent. Capture card mode shows video (and, if turned on, plays sound) from an HDMI capture card plugged into this device on this device only: it is never recorded, stored or sent anywhere, and keyboard and mouse input through a KVM dongle goes only down its USB cable. Ariad Host reads a version file from our download location at launch and once a day to check for updates; it carries no personal data, and the file host sees the requesting IP address. The Ariad apps themselves do not make this request.</p>
   <h2>5. Permissions</h2>
-  <p>Local Network (find and connect to your Mac), Face ID (optional, off by default), Mac folders in Files and Finder (optional), Camera (optional: shows an HDMI capture card in capture card mode; the built-in camera is not used), Microphone (Mac, optional, off by default: plays a capture card’s sound).</p>
+  <p>Local Network (find and connect to your Mac), Face ID (optional, off by default), Mac folders in Files and Finder (optional), Camera (optional: shows an HDMI capture card in capture card mode; the built-in camera is not used), Microphone (optional, off by default: while on, sends this device’s microphone sound to your own connected Mac and stores nothing; a capture card’s sound is only played on this device), Speech Recognition (iPhone and iPad, optional: with Voice on, turns what you say into text on this device only and stores nothing).</p>
   <h2>6. Contact</h2>
   <p>Youngjun Seo · <a href="mailto:loopai.appsupport@gmail.com">loopai.appsupport@gmail.com</a></p>
   </div>
