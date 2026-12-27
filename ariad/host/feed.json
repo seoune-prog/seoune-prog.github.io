@@ -1,12 +1,12 @@
 {
   "version": "0.2.0",
-  "build": "902",
+  "build": "903",
   "minimumOS": "14.0",
-  "url": "AriadHost-0.2.0-902.zip",
-  "sha256": "869ec67fe3743f2c467f3ddf4d228b6622a340a970dd5ce0051b4a619fa754a2",
-  "size": 35197872,
+  "url": "AriadHost-0.2.0-903.zip",
+  "sha256": "a65e37fe49154f60de0f768d87b277be730e4238e4f89c848cc886f631d0f4b6",
+  "size": 35198849,
   "notes": {
-    "ko": "iPhone과 iPad의 마이크를 Mac의 입력으로 쓰고, 말로 Mac을 쓸 수 있습니다. 마이크를 쓰려면 Mac의 로그인 항목에서 Ariad Host를 허용하세요. 첫 화면에 Mac의 배경화면과 최근 쓴 앱이 보이고, 연결 문제를 고쳤습니다.",
-    "en": "Use your iPhone or iPad microphone as your Mac's input, and use your Mac by voice. To use the microphone, allow Ariad Host in Login Items on your Mac. The first screen now shows your Mac's wallpaper and recent apps, and connection problems are fixed."
+    "ko": "연결을 시작할 때 화면이 나오지 않고 멈출 수 있던 문제를 고쳤습니다. 마이크를 쓰려면 Mac의 로그인 항목에서 Ariad Host를 허용해 주세요.",
+    "en": "Fixed an issue where the screen could fail to appear when starting a connection. To use the microphone, allow Ariad Host in Login Items on your Mac."
   }
 }
