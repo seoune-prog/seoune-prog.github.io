@@ -1,12 +1,12 @@
 {
   "version": "0.2.0",
-  "build": "869",
+  "build": "902",
   "minimumOS": "14.0",
-  "url": "AriadHost-0.2.0-869.zip",
-  "sha256": "fb0dfb137683d5b1ffe6b286016113aef888e2c3d818dec846cae877ad175067",
-  "size": 33536758,
+  "url": "AriadHost-0.2.0-902.zip",
+  "sha256": "869ec67fe3743f2c467f3ddf4d228b6622a340a970dd5ce0051b4a619fa754a2",
+  "size": 35197872,
   "notes": {
-    "ko": "iPhone에서 입력란을 누르면 키보드가 열리고, iPad에서는 Mac Dock 위치를 선택할 수 있습니다. 파일을 받을 폴더를 지정할 수 있고, 네트워크가 바뀔 때 화면 복구와 포인터 동작을 개선했습니다. 새 기능은 최신 Ariad 앱에서 사용할 수 있습니다.",
-    "en": "Improved screen recovery and pointer handling when switching networks. With the latest Ariad app, tapping a text field opens the iPhone keyboard, you can choose the Mac Dock position on iPad, and you can select where the Mac saves incoming files."
+    "ko": "iPhone과 iPad의 마이크를 Mac의 입력으로 쓰고, 말로 Mac을 쓸 수 있습니다. 마이크를 쓰려면 Mac의 로그인 항목에서 Ariad Host를 허용하세요. 첫 화면에 Mac의 배경화면과 최근 쓴 앱이 보이고, 연결 문제를 고쳤습니다.",
+    "en": "Use your iPhone or iPad microphone as your Mac's input, and use your Mac by voice. To use the microphone, allow Ariad Host in Login Items on your Mac. The first screen now shows your Mac's wallpaper and recent apps, and connection problems are fixed."
   }
 }
