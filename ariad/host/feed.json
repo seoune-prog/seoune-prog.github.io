@@ -1,12 +1,12 @@
 {
   "version": "0.2.0",
-  "build": "903",
+  "build": "909",
   "minimumOS": "14.0",
-  "url": "AriadHost-0.2.0-903.zip",
-  "sha256": "a65e37fe49154f60de0f768d87b277be730e4238e4f89c848cc886f631d0f4b6",
-  "size": 35198849,
+  "url": "AriadHost-0.2.0-909.zip",
+  "sha256": "d92c48cb6bf1ea4076dfb5814297cba45a81942093b37e1593b516554779719e",
+  "size": 35298141,
   "notes": {
-    "ko": "연결을 시작할 때 화면이 나오지 않고 멈출 수 있던 문제를 고쳤습니다. 마이크를 쓰려면 Mac의 로그인 항목에서 Ariad Host를 허용해 주세요.",
-    "en": "Fixed an issue where the screen could fail to appear when starting a connection. To use the microphone, allow Ariad Host in Login Items on your Mac."
+    "ko": "먼 곳에서 연결할 때 화면이 더 빨리 선명해집니다.",
+    "en": "The screen sharpens sooner when you connect from far away."
   }
 }
