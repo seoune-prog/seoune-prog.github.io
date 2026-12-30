@@ -1,12 +1,12 @@
 {
   "version": "0.2.0",
-  "build": "909",
+  "build": "913",
   "minimumOS": "14.0",
-  "url": "AriadHost-0.2.0-909.zip",
-  "sha256": "d92c48cb6bf1ea4076dfb5814297cba45a81942093b37e1593b516554779719e",
-  "size": 35298141,
+  "url": "AriadHost-0.2.0-913.zip",
+  "sha256": "1d761526a3de60926ff975485605b7adf3b94f6c1a470829914e7d3f7fb39d1c",
+  "size": 35619857,
   "notes": {
-    "ko": "먼 곳에서 연결할 때 화면이 더 빨리 선명해집니다.",
-    "en": "The screen sharpens sooner when you connect from far away."
+    "ko": "집 밖에서 연결하는 방법을 늘렸습니다.",
+    "en": "More ways to connect when you’re away from home."
   }
 }
