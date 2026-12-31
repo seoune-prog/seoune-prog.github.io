@@ -1,12 +1,12 @@
 {
   "version": "0.2.0",
-  "build": "917",
+  "build": "919",
   "minimumOS": "14.0",
-  "url": "AriadHost-0.2.0-917.zip",
-  "sha256": "c2009acac3432cd4751f091922247543c5272826ffb48b38ed7b01b242a1586c",
-  "size": 36146088,
+  "url": "AriadHost-0.2.0-919.zip",
+  "sha256": "c2fc60b6ade1ebf72754849c7415521ed6f63a88afe04c9d6694909911b66010",
+  "size": 35987335,
   "notes": {
-    "ko": "macOS 27에서 Mac이 갑자기 재시동되는 것을 막기 위해, Ariad Host를 켤 때 하던 화면 인코더 시험을 하지 않습니다. 이 때문에 새로 설치했거나 macOS를 업데이트한 Mac에서는 화질 「최고」에서도 작은 색 글자가 전보다 덜 선명할 수 있습니다.",
-    "en": "On macOS 27, Ariad Host no longer runs its video encoder test at launch, to help keep your Mac from restarting unexpectedly. After a new install or a macOS update, small colored text may look less sharp at the highest picture quality."
+    "ko": "모니터가 있는 Mac은 앱 1.0.7 (919)부터 Mac의 원래 화면이 먼저 보입니다. 전처럼 보려면 연결 중 메뉴의 화면 › 보는 화면에서 「이 기기에 맞춤」을 고르세요. 화면을 보내다가 갑자기 재시동된 Mac은 당분간 화면을 CPU로 보냅니다. Mac 화면의 글자가 절반 크기로 작아질 수 있던 문제를 고쳤습니다.",
+    "en": "Starting with app version 1.0.7 (919), a Mac with a display shows its own screen first. To see it the way it was, choose Fit to This Device under Display in View while connected. A Mac that restarted unexpectedly while sending its screen now sends it using the CPU for the time being. Fixed an issue that could shrink text on the Mac's screen to half its size."
   }
 }
