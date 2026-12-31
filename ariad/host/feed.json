@@ -1,12 +1,12 @@
 {
   "version": "0.2.0",
-  "build": "916",
+  "build": "917",
   "minimumOS": "14.0",
-  "url": "AriadHost-0.2.0-916.zip",
-  "sha256": "53b692a111b61d3c9038da3fbbb5f2bd41d43d7eb7f59cae71d1c5443d157bd9",
-  "size": 36141665,
+  "url": "AriadHost-0.2.0-917.zip",
+  "sha256": "c2009acac3432cd4751f091922247543c5272826ffb48b38ed7b01b242a1586c",
+  "size": 36146088,
   "notes": {
-    "ko": "한 줄 검색창에서 화면 키보드의 엔터를 눌러도 바로 전송되지 않습니다. Apple 계정이 다른 iPhone과 iPad도 집에서 한 번 연결해 두면 밖에서 접속할 수 있습니다(모두 Ariad 1.0.7 이상). 화면을 보고 있지 않은 기기가 다른 기기의 접속을 끊던 문제를 고쳤습니다. macOS 27.0과 27.1에서는 Mac이 멈추는 것을 막기 위해 확장 화면을 쓸 수 없으며, 27.2 이상으로 업데이트하면 쓸 수 있습니다.",
-    "en": "On iPhone, Return on the on-screen keyboard no longer submits a one-line search field. An iPhone or iPad on a different Apple Account can now connect when you’re away, after connecting once at home. Both require Ariad 1.0.7 or later. Fixed an issue where a device not showing the screen could cut off another device as it connected. On macOS 27.0 and 27.1, the extended display is unavailable to help keep your Mac from restarting unexpectedly. Update to macOS 27.2 or later to use it."
+    "ko": "macOS 27에서 Mac이 갑자기 재시동되는 것을 막기 위해, Ariad Host를 켤 때 하던 화면 인코더 시험을 하지 않습니다. 이 때문에 새로 설치했거나 macOS를 업데이트한 Mac에서는 화질 「최고」에서도 작은 색 글자가 전보다 덜 선명할 수 있습니다.",
+    "en": "On macOS 27, Ariad Host no longer runs its video encoder test at launch, to help keep your Mac from restarting unexpectedly. After a new install or a macOS update, small colored text may look less sharp at the highest picture quality."
   }
 }
