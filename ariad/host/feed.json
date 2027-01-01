@@ -1,12 +1,12 @@
 {
   "version": "0.2.0",
-  "build": "919",
+  "build": "922",
   "minimumOS": "14.0",
-  "url": "AriadHost-0.2.0-919.zip",
-  "sha256": "c2fc60b6ade1ebf72754849c7415521ed6f63a88afe04c9d6694909911b66010",
-  "size": 35987335,
+  "url": "AriadHost-0.2.0-922.zip",
+  "sha256": "f5d1ef735c76c3f493f89c1d027bafdfc4e1c763e81a0c36651a8aa60d41df67",
+  "size": 36266296,
   "notes": {
-    "ko": "모니터가 있는 Mac은 앱 1.0.7 (919)부터 Mac의 원래 화면이 먼저 보입니다. 전처럼 보려면 연결 중 메뉴의 화면 › 보는 화면에서 「이 기기에 맞춤」을 고르세요. 화면을 보내다가 갑자기 재시동된 Mac은 당분간 화면을 CPU로 보냅니다. Mac 화면의 글자가 절반 크기로 작아질 수 있던 문제를 고쳤습니다.",
-    "en": "Starting with app version 1.0.7 (919), a Mac with a display shows its own screen first. To see it the way it was, choose Fit to This Device under Display in View while connected. A Mac that restarted unexpectedly while sending its screen now sends it using the CPU for the time being. Fixed an issue that could shrink text on the Mac's screen to half its size."
+    "ko": "다른 기기에서 복사한 파일을 받을 때 Ariad Host가 꺼질 수 있던 문제를 고쳤습니다. 복사한 내용이 드물게 전달되지 않거나, 복사한 직후 붙여넣으면 이전 내용이 붙던 문제도 고쳤습니다.",
+    "en": "Fixed an issue where Ariad Host could quit when receiving files copied on another device. Also fixed rare cases where a copy didn't reach the other device, or pasting right after copying pasted the previous content."
   }
 }
